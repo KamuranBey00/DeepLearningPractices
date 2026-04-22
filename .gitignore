@@ -1,0 +1,7 @@
+﻿**/data/
+*.pth
+*.h5
+*.pkl
+*.zip
+*.rar
+*.7z
